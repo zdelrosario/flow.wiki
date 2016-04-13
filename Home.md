@@ -1,6 +1,6 @@
 # ToDo List:
 ## Grid Code
-* Fix tuple storage/access
+* ~~Fix tuple storage/access~~
 * Handle boundary conditions (neumann, periodic)
 * Pass grid mapping (math expression handling)
 * Compute transform matrix
