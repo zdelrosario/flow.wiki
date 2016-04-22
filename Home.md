@@ -2,7 +2,7 @@
 ## Grid Code
 * ~~Fix tuple storage/access~~
 * Implement cell object (references nearby points)
-* Implement dual grid (computes velocity gradient on dual grid)
+* Implement dual grid
 * Implement euler and viscous fluxes
 
 * Handle boundary conditions (neumann, periodic)
