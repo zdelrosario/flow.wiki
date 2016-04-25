@@ -10,5 +10,7 @@
 * Compute transform matrix
 * Compute cell properties (area, edge normals, edge lengths)
 
+* Implement cell object via boost::iterator_facade (http://wordaligned.org/articles/boost-iterator-facade)
+
 ## Solver Code
 * JST
