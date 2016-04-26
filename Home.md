@@ -7,6 +7,7 @@
 * Create visualization script
 * Verify euler flux
 * Handle boundary conditions (neumann, periodic)
+
 ### Up Next
 * Implement dual grid
 * Implement viscous flux
