@@ -4,9 +4,9 @@
 * ~~Fix tuple storage/access~~
 * ~~Implement cell object (references nearby points)~~
 * ~~Implement euler flux~~
-* Create visualization script
-* Verify euler flux
+* ~~Create visualization script~~
 * Handle boundary conditions (neumann, periodic)
+* Verify euler flux
 
 ### Up Next
 * Implement dual grid
