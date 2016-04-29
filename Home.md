@@ -5,7 +5,7 @@
 * ~~Implement cell object (references nearby points)~~
 * ~~Implement euler flux~~
 * ~~Create visualization script~~
-* Handle boundary conditions (neumann, periodic)
+* ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
 * Verify euler flux
 
 ### Up Next
