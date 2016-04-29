@@ -6,12 +6,13 @@
 * ~~Implement euler flux~~
 * ~~Create visualization script~~
 * ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
+* Implement RK4
+
+### Up Next
 * Implement dual grid
 * Implement viscous flux
 * Verify euler flux
-
-### Up Next
-* Pass grid mapping (math expression handling)
+* Pass grid mapping (probably a functor)
 * Compute transform matrix
 * Modify visualization script to compute boundary layer properties
 
