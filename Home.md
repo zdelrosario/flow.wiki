@@ -7,6 +7,7 @@
 * ~~Create visualization script~~
 * ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
 * Implement RK4
+* May need to set fixed pressure at outlet -- will require more elaborate BC
 
 ### Up Next
 * Implement dual grid
