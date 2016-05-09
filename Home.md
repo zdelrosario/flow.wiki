@@ -6,9 +6,10 @@
 * ~~Implement euler flux~~
 * ~~Create visualization script~~
 * ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
-* Debug euler flux (weird around lower boundary)
-* Implement viscous flux using dual grid
+* ~~Implement viscous flux using dual grid~~
+* Debug all fluxes
 * Implement more BC handling -- Riemann invariants for wave handling
+* Grid stretch fore and aft of plate
 * Complete RK4
 
 ### Up Next
