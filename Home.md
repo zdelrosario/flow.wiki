@@ -7,9 +7,9 @@
 * ~~Create visualization script~~
 * ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
 * ~~Implement viscous flux using dual grid~~
+* ~~Grid stretch fore and aft of plate~~
 * Debug all fluxes
-* Implement more BC handling -- Riemann invariants for wave handling
-* Grid stretch fore and aft of plate
+* Implement more BC handling -- see McCormack Ch12
 * Complete RK4
 
 ### Up Next
