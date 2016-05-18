@@ -8,9 +8,10 @@
 * ~~Handle boundary conditions neumann & dirichlet~~, probably don't need periodic
 * ~~Implement viscous flux using dual grid~~
 * ~~Grid stretch fore and aft of plate~~
+* ~~Implement more BC handling -- see McCormack Ch12~~
+* ~~Complete RK4~~
+* Implement stopping criterion (L-infty norm on fluxes?)
 * Debug all fluxes
-* Implement more BC handling -- see McCormack Ch12
-* Complete RK4
 
 ### Up Next
 * Pass grid mapping (probably a functor)
